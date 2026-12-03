@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite the associated article; citation details will be added on publication."
+title: "China Stroke and Dementia Model"
+type: software
+license: MIT
+authors:
+  - family-names: "Shao"
+    given-names: "Weihao"
+    affiliation: "Department of Neurology, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China"
